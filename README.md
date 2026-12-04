@@ -61,5 +61,5 @@ Soy Ingeniero de Sistemas enfocado en desarrollo Full Stack y automatización de
 ---
 
 <p align="center">
-  © 2025 Antonio Reyes · Todos los derechos reservados
+  © 2027 Antonio Reyes · Todos los derechos reservados
 </p>
